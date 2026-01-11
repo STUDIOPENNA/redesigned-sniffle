@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studio Penna - Amministrazioni e Servizi CED</title>
+    <style>
+        :root { --primary: #1e3a5f; --secondary: #c0392b; --accent: #3498db; --light: #f4f7f6; --ced-green: #27ae60; }
+        body { font-family: 'Segoe UI', Arial, sans-serif; line-height: 1.6; color: #333; margin: 0; background-color: var(--light); }
+        
+        /* Header */
+        header { background: white; padding: 30px 0; text-align: center; border-bottom: 3px solid var(--primary); }
+        .studio-name { font-size: 2.2rem; font-weight: bold; color: var(--primary); margin: 0; letter-spacing: 1px; }
+        .motto { font-style: italic; color: var(--secondary); font-weight: 600; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 1.5px; margin-top: 5px; }
+
+        /* Hero Section */
+        .hero { 
+            background: linear-gradient(rgba(30, 58, 95, 0.8), rgba(30, 58, 95, 0.8)), 
+                        url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1350&q=80'); 
+            background-size: cover; background-position: center; color: white; padding: 80px 20px; text-align: center; 
+        }
+        .hero h1 { font-size: 2.4rem; margin: 0; font-weight: 700; }
+        .hero p { font-size: 1.2rem; margin-top: 15px; opacity: 0.9; }
+
+        .container { max-width: 1200px; margin: auto; padding: 20px; }
+        .section-title { text-align: center; margin: 40px 0 30px; color: var(--primary); text-transform: uppercase; border-bottom: 2px solid #ddd; padding-bottom: 10px; }
+
+        /* Griglia Gestione Condomini */
+        .grid-condo { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin-bottom: 50px; }
+        .card-condo { background: white; padding: 25px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); border-left: 5px solid var(--accent); }
+        .card-condo h3 { color: var(--accent); margin-top: 0; font-size: 1.4rem; }
+
+        /* Sezione CED Layout Orizzontale */
+        .ced-box { background: white; border: 2px solid var(--ced-green); border-radius: 12px; padding: 40px; margin-top: 30px; box-shadow: 0 6px 20px rgba(0,0,0,0.05); }
+        .ced-header { text-align: center; margin-bottom: 20px; }
+        .ced-header h2 { color: var(--ced-green); display: inline-block; margin: 0; font-size: 2rem; }
+        .badge-new { background: var(--ced-green); color: white; padding: 5px 15px; border-radius: 6px; font-size: 0.8rem; font-weight: bold; vertical-align: middle; margin-left: 15px; text-transform: uppercase; }
+        .ced-intro { text-align: center; max-width: 1000px; margin: 0 auto 40px; font-size: 1.1rem; }
+        
+        .ced-row { display: flex; justify-content: space-between; gap: 20px; flex-wrap: nowrap; text-align: left; }
+        .ced-column { flex: 1; padding: 0 10px; }
+        .ced-column h4 { margin: 0 0 10px 0; color: #222; font-size: 1.1rem; font-weight: 700; }
+        .ced-column p { margin: 0; font-size: 0.9rem; color: #555; line-height: 1.4; }
+        
+        .promo-text { text-align: center; margin-top: 40px; font-weight: bold; color: var(--ced-green); font-size: 1.2rem; border-top: 1px solid #eee; padding-top: 20px; }
+
+        /* Footer */
+        .footer { background: #fff; border-top: 1px solid #eee; padding: 50px 20px; text-align: center; margin-top: 60px; }
+        .contact-line { font-size: 1.15rem; color: var(--primary); font-weight: 500; margin-bottom: 10px; }
+        .preventivo-footer { color: var(--secondary); font-weight: bold; margin-bottom: 30px; font-size: 1.2rem; text-transform: uppercase; }
+        .btn-group { display: flex; flex-wrap: wrap; justify-content: center; gap: 15px; }
+        .btn { display: inline-block; padding: 14px 32px; border-radius: 50px; text-decoration: none; font-weight: bold; transition: 0.3s; font-size: 1rem; }
+        .btn-primary { background: var(--primary); color: white; }
+        .btn-wa { background: #25d366; color: white; }
+        .tax-data { font-size: 0.8rem; color: #aaa; margin-top: 40px; border-top: 1px solid #f0f0f0; padding-top: 20px; }
+
+        @media (max-width: 900px) {
+            .ced-row { flex-wrap: wrap; }
+            .ced-column { flex: 1 1 45%; margin-bottom: 20px; }
+        }
+        @media (max-width: 600px) {
+            .ced-column { flex: 1 1 100%; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="studio-name">STUDIO PENNA</div>
+    <div class="motto">Professionalità - Trasparenza - Innovazione</div>
+</header>
+
+<section class="hero">
+    <h1>Amministrazione Condominiale e Consortile a Roma</h1>
+    <p>Gestione moderna, efficiente e trasparente guidata da Alessandro Penna</p>
+</section>
+
+<div class="container">
+    
+    <h2 class="section-title">Amministrazione Condominiale</h2>
+    <div class="grid-condo">
+        <div class="card-condo">
+            <h3>Gestione Moderna</h3>
+            <p>Accesso al portale web e all'App "MIO CONDOMINIO" per consultare documenti e contabilità in tempo reale.</p>
+        </div>
+        <div class="card-condo">
+            <h3>Certificazione Garantita</h3>
+            <p>Amministratore iscritto A.N.AMM.I. (Z219) e Revisore Contabile Condominiale con polizza professionale attiva.</p>
+        </div>
+        <div class="card-condo">
+            <h3>Massima Trasparenza</h3>
+            <p>Allineamento di cassa mensile e comunicazioni costanti tramite canali digitali dedicati.</p>
+        </div>
+    </div>
+
+    <div class="ced-box">
+        <div class="ced-header">
+            <h2>Servizio CED per Amministratori</h2>
+            <span class="badge-new">New</span>
+        </div>
+        
+        <p class="ced-intro">
+            Lo Studio Penna offre un servizio di <strong>Centro Elaborazione Dati (CED)</strong> rivolto ai colleghi amministratori. Grazie alla qualifica di <strong>Revisore Contabile Condominiale</strong>, garantiamo massima precisione e conformità normativa.
+        </p>
+
+        <div class="ced-row">
+            <div class="ced-column">
+                <h4>• Elaborazione Bilanci</h4>
+                <p>Redazione rendiconti ordinari e straordinari completi di riparti e prospetti sintetici.</p>
+            </div>
+            <div class="ced-column">
+                <h4>• Adempimenti Fiscali</h4>
+                <p>Gestione Certificazioni Uniche, Modelli 770 e pratiche per detrazioni fiscali.</p>
+            </div>
+            <div class="ced-column">
+                <h4>• Analisi Contabile</h4>
+                <p>Revisione e quadratura dei conti per stabili complessi o gestioni pregresse.</p>
+            </div>
+            <div class="ced-column">
+                <h4>• Risoluzione Criticità</h4>
+                <p>Servizio <strong>"spot"</strong> dedicato alla ricerca e risoluzione di problemi specifici su bilanci o contabilità disallineate.</p>
+            </div>
+        </div>
+        
+        <p class="promo-text">Richiedi un preventivo gratuito e personalizzato per il tuo studio</p>
+    </div>
+</div>
+
+<footer class="footer">
+    <div class="contact-line">
+        📍 Via A. Giuffrè 197, 00128 Roma | 📞 393.5474033 | ✉️ amministrazione.penna@gmail.com
+    </div>
+    <div class="preventivo-footer">Preventivi Gratuiti e Personalizzati</div>
+    <div class="btn-group">
+        <a href="tel:3935474033" class="btn btn-primary">Chiama Ora</a>
+        <a href="https://wa.me/3935474033" class="btn btn-wa">WhatsApp</a>
+        <a href="mailto:amministrazione.penna@gmail.com" class="btn btn-primary">Invia Email</a>
+    </div>
+    <div class="tax-data">
+        P.IVA: 14511711005 | C.F.: PNNLSN83L01H5010 | PEC: amministrazione.penna@pec.it
+    </div>
+</footer>
+
+</body>
+</html>
